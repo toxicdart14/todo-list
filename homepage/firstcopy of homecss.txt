@@ -1,0 +1,229 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #43cea2, #185a9d);
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    min-height: 100vh;
+  }
+  
+  .container {
+    margin-top: 30px;
+    width: 90%;
+    max-width: 600px;
+  }
+  
+  /* Calendar */
+  .calendar {
+    background: rgba(255, 255, 255, 0.15);
+    padding: 15px;
+    border-radius: 15px;
+    margin-bottom: 20px;
+    backdrop-filter: blur(10px);
+  }
+  
+  .calendar-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  
+  .calendar-grid {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    gap: 8px;
+    margin-top: 15px;
+  }
+  
+  .calendar-grid div {
+    background: rgba(255, 255, 255, 0.2);
+    padding: 10px;
+    text-align: center;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.2s;
+  }
+  
+  .calendar-grid div.today {
+    background: #ffb347;
+    font-weight: bold;
+  }
+  
+  .calendar-grid div:hover {
+    background: rgba(255, 255, 255, 0.4);
+  }
+  
+  /* Tasks */
+  .tasks {
+    background: rgba(255, 255, 255, 0.15);
+    padding: 15px;
+    border-radius: 15px;
+    backdrop-filter: blur(10px);
+  }
+  
+  .tasks ul {
+    list-style: none;
+    padding: 0;
+  }
+  
+  .tasks li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: rgba(255, 255, 255, 0.2);
+    margin: 8px 0;
+    padding: 8px 12px;
+    border-radius: 10px;
+  }
+  
+  .task-actions button {
+    margin-left: 6px;
+    border: none;
+    background: transparent;
+    color: white;
+    cursor: pointer;
+    font-size: 16px;
+  }
+  
+
+/*Style the addtaskbutton*/
+#addTaskBtn {
+  margin-top: 10px;
+  width: 100%;
+  padding: 10px;
+  border: none;
+  border-radius: 10px;
+  background: rgba(255, 255, 255, 0.3);
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+#addTaskBtn:hover {
+  background: rgba(255, 255, 255, 0.5);
+}
+
+
+
+.task-actions {
+  position: relative; /* anchor point */
+}
+
+.task-menu {
+  position: absolute;
+  top: 0;          /* align with top of button */
+  right: 100%;     /* 👈 place it on the left side */
+  margin-right: 8px;
+  background: rgba(255, 255, 255, 0.9);
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+  display: flex;
+  flex-direction: column;
+  min-width: 100px;
+  z-index: 10;
+}
+
+/*Task menu*/
+.task-menu {
+  position: absolute;
+  top: 100%;
+  right: 0;
+  background: rgba(255, 255, 255, 0.9);
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+  display: flex;
+  flex-direction: column;   /* 👈 stacks them vertically */
+  min-width: 100px;
+  z-index: 10;
+}
+
+.task-menu button {
+  padding: 8px 12px;
+  border: none;
+  background: transparent;
+  text-align: left;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.task-menu button:hover {
+  background: rgba(0,0,0,0.1);
+}
+
+
+.task-option {
+  padding: 5px 0;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.task-option:hover {
+  background: rgba(255, 255, 255, 0.15);
+  border-radius: 4px;
+} 
+
+
+/*Task Done Filed Logic*/
+.task-status {
+  display: block;
+  margin-top: 6px;
+  font-size: 12px;
+  color: rgba(255, 255, 255, 0.7);
+}
+
+.done-status {
+  color: #aaffaa; /* soft green */
+}
+
+.failed-status {
+  color: #ff9999; /* soft red */
+}
+
+/* Jump to Date*/
+#jumpDate {
+  width: 100%;
+  padding: 8px 10px;
+  border-radius: 10px;
+  border: none;
+  margin-bottom: 10px;
+  background: rgba(255, 255, 255, 0.15);
+  color: white;
+  font-size: 14px;
+  text-align: center;
+  backdrop-filter: blur(5px);
+  cursor: pointer;
+}
+
+#jumpDate::-webkit-calendar-picker-indicator {
+  filter: invert(1);
+  cursor: pointer;
+}
+
+ /*More Button*/
+.more-menu button {
+  display: block;
+  width: 100%;
+  padding: 8px;
+  background: transparent;
+  border: none;
+  color: white;
+  text-align: left;
+  cursor: pointer;
+}
+
+.more-menu button:hover {
+  background: rgba(255, 255, 255, 0.2);
+} 
+
+.edit-input {
+  flex: 1;
+  padding: 6px;
+  border: none;
+  border-radius: 6px;
+  outline: none;
+  background: rgba(255, 255, 255, 0.2);
+  color: white;
+}
