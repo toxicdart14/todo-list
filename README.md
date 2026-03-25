@@ -33,5 +33,5 @@ It allows you to add tasks, mark them as done/failed, and manage them with an ea
 ## ▶️ How to Run
 1. Clone the repo:
    ```bash
-   git clone https://github.com/your-username/task-calendar.git
+   git clone https://github.com/tejasthorat14/todo-list.git
 2. Open index.html in your browser.
